@@ -253,6 +253,7 @@ Official integrations are maintained by companies building production ready MCP 
 - **[ScreenshotOne](https://github.com/screenshotone/mcp/)** - Render website screenshots with [ScreenshotOne](https://screenshotone.com/)
 - **[Semgrep](https://github.com/semgrep/mcp)** - Enable AI agents to secure code with [Semgrep](https://semgrep.dev/).
 - **[Sentry](https://github.com/getsentry/sentry-mcp)** - Official MCP server for [Sentry](https://sentry.io).
+- **[SeqBench](https://github.com/Leyaoanchor/seqbench-cursor-plugin)** - DNA, RNA and protein sequence analysis: batch processing and workflow pipelines over whole FASTA files, primer design, restriction & cloning simulation, CRISPR guide design, codon optimization, and sequence alignment. Remote server at [seqbench.com/api/mcp](https://seqbench.com/mcp).
 - **[SingleStore](https://github.com/singlestore-labs/mcp-server-singlestore)** - Interact with the SingleStore database platform
 - **[SlideSpeak](https://github.com/SlideSpeak/slidespeak-mcp)** - Create presentations and PowerPoints using AI and SlideSpeak MCP
 - **[SonarQube](https://github.com/SonarSource/sonarqube-mcp-server)** - Provides seamless integration with [SonarQube](https://www.sonarsource.com/) Server or Cloud, and enables analysis of code snippets directly within the agent context
